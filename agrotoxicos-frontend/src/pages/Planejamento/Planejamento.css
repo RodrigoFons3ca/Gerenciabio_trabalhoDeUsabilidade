@@ -1,0 +1,258 @@
+.planejamento-container {
+    padding: 16px 0;
+  }
+  
+  /* Cartões de contagem */
+  .contagens-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  
+  .contagem-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 2px solid transparent;
+  }
+  
+  .contagem-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .contagem-card.active {
+    border-color: var(--primary-color);
+  }
+  
+  .contagem-valor {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  
+  .contagem-valor.atrasada {
+    color: #e53935;
+  }
+  
+  .contagem-valor.programada {
+    color: #1976d2;
+  }
+  
+  .contagem-valor.realizada {
+    color: #43a047;
+  }
+  
+  .contagem-valor.todas {
+    color: #7b1fa2;
+  }
+  
+  .contagem-label {
+    font-size: 0.9rem;
+    color: #666;
+  }
+  
+  /* Filtro */
+  .filtro-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    margin-bottom: 20px;
+  }
+  
+  .filtro-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #555;
+    font-weight: 500;
+  }
+  
+  .clear-filtro {
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    font-weight: 500;
+    cursor: pointer;
+    padding: 4px 8px;
+  }
+  
+  .clear-filtro:hover {
+    text-decoration: underline;
+  }
+  
+  /* Lista de aplicações */
+  .aplicacoes-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .aplicacao-item {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 16px;
+    background-color: white;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #ccc;
+  }
+  
+  .aplicacao-item.status-atrasada {
+    border-left-color: #e53935;
+  }
+  
+  .aplicacao-item.status-programada {
+    border-left-color: #1976d2;
+  }
+  
+  .aplicacao-item.status-realizada {
+    border-left-color: #43a047;
+  }
+  
+  .aplicacao-data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 16px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    min-width: 70px;
+  }
+  
+  .dia {
+    font-size: 1.8rem;
+    font-weight: bold;
+    line-height: 1;
+  }
+  
+  .mes-ano {
+    font-size: 0.8rem;
+    color: #666;
+  }
+  
+  .aplicacao-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .aplicacao-info h3 {
+    font-size: 1.1rem;
+    margin: 0 0 8px 0;
+    color: var(--text-dark);
+  }
+  
+  .aplicacao-bioinsumo, .aplicacao-dose {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 0;
+  }
+  
+  .aplicacao-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 16px;
+    margin-top: 8px;
+    width: fit-content;
+  }
+  
+  .aplicacao-status.status-atrasada {
+    background-color: #ffebee;
+    color: #c62828;
+  }
+  
+  .aplicacao-status.status-programada {
+    background-color: #e3f2fd;
+    color: #0d47a1;
+  }
+  
+  .aplicacao-status.status-realizada {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+  }
+  
+  .aplicacao-acoes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    justify-content: center;
+  }
+  
+  .btn-concluir, .btn-ver-lavoura {
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  
+  .btn-concluir {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+  }
+  
+  .btn-concluir:hover {
+    background-color: var(--primary-dark);
+  }
+  
+  .btn-ver-lavoura {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    text-decoration: none;
+  }
+  
+  .btn-ver-lavoura:hover {
+    background-color: #f5f5f5;
+  }
+  
+  .sem-aplicacoes {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+  }
+  
+  .loading {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+  }
+  
+  /* Responsividade */
+  @media (max-width: 768px) {
+    .aplicacao-item {
+      grid-template-columns: auto 1fr;
+      grid-template-rows: auto auto;
+    }
+    
+    .aplicacao-acoes {
+      grid-column: 1 / -1;
+      flex-direction: row;
+      justify-content: flex-start;
+      margin-top: 12px;
+    }
+    
+    .contagens-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
